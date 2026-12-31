@@ -1,0 +1,62 @@
+[
+  {
+    "lead": true,
+    "title": "Affiliate software bill keeps climbing",
+    "text": "We run a small SaaS and our affiliate platform now costs more than the sales it brings. What else is out there?"
+  },
+  {
+    "lead": true,
+    "title": "How do you pay creators per sale?",
+    "text": "Launching a creator program for our Shopify store next month. How do you track who drove which order and pay them?"
+  },
+  {
+    "lead": true,
+    "title": "Want customers to refer friends",
+    "text": "Our app is live with 200 users. I want to give a cut to anyone who brings a paying customer. How do I set that up?"
+  },
+  {
+    "lead": true,
+    "title": "Coupon codes leaking",
+    "text": "We give each partner a discount code but they end up on coupon sites and we pay commission on the wrong sales. How do you handle attribution?"
+  },
+  {
+    "lead": true,
+    "title": "Spreadsheet is not coping",
+    "text": "I have 30 partners for my course platform and calculate their commissions by hand every month. There has to be a better way."
+  },
+  {
+    "lead": false,
+    "title": "Best affiliate programs to join?",
+    "text": "I have a small blog and want to earn money promoting SaaS tools. Which programs pay the most?"
+  },
+  {
+    "lead": false,
+    "title": "We built an affiliate tracker",
+    "text": "Excited to launch our affiliate tracking tool today. 50 percent off for early users, link below."
+  },
+  {
+    "lead": false,
+    "title": "How do I track my Facebook ads?",
+    "text": "Conversions in Ads Manager do not match my store orders. Which attribution tool do you use?"
+  },
+  {
+    "lead": false,
+    "title": "Sales commission plan for reps",
+    "text": "Hiring our first two salespeople. What commission structure works for a B2B SaaS?"
+  },
+  {
+    "lead": false,
+    "title": "My affiliate link got banned",
+    "text": "Reddit removed my post for having a referral link. How do I promote offers without getting flagged?"
+  },
+  {
+    "lead": false,
+    "title": "Finally hit 798 MRR",
+    "text": "Only two customers so far. How did you get from 2 to 10?"
+  },
+  {
+    "lead": false,
+    "title": "Is support breaking for solo developers?",
+    "text": "I run several products and support is eating my week."
+  }
+]

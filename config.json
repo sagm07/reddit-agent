@@ -1,0 +1,12 @@
+{
+  "model": "qwen2.5:3b",
+  "model_url": "http://localhost:11434/v1/chat/completions",
+  "user_agent": "windows:flurro-lead-agent:v1 (by /u/YOUR_REDDIT_USERNAME)",
+  "subreddits": ["SaaS", "shopify", "ecommerce", "startups"],
+  "hn_phrases": ["affiliate program", "referral program", "creator program", "affiliate tracking", "affiliate software"],
+  "max_age_days": 14,
+  "max_posts_per_run": 40,
+  "keywords": ["affiliate", "referral", "refer ", "commission", "creator program", "partner", "ambassador", "influencer", "discount code", "coupon code", "give a cut", "per sale"],
+  "product_name": "Flurro",
+  "product_line": "an affiliate tracking platform"
+}
